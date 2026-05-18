@@ -2,7 +2,7 @@
 
 ## Stack:
 -- Python: Pandas
--- ML: CatBoost, XGBoost, LightGBM
+-- ML: CatBoost
 -- Deployment: FastAPI
 
 ## Usage:
